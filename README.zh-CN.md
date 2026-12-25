@@ -8,6 +8,10 @@
   <img src="preview.png" alt="HealthAware™" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863184945"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊: 订阅"></a>
+</p>
+
 <h3 align="center">各位幸存者，隆重推出：HealthAware™</h3>
 
 你的胳膊还好吗？是不是快掉了？以前你只能靠猜。HealthAware™ 给健康面板里的每个状态都加上百分比和趋势，让你以科学的精度，看着自己一点点散架。

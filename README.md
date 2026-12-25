@@ -8,6 +8,10 @@
   <img src="preview.png" alt="HealthAware™" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863184945"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
+</p>
+
 <h3 align="center">Survivors, we present: HealthAware™</h3>
 
 Is your arm fine? Is it falling off? Until today, you had to guess. HealthAware™ adds a percentage and a trend to every status in your Health panel, so you can watch yourself fall apart with scientific accuracy.
