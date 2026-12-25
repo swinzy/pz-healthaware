@@ -44,6 +44,8 @@ Is your arm fine? Is it falling off? Until today, you had to guess. HealthAware�
 Keep alive. Stay safe.\
 *HealthAware™. Now you know.*
 
+It is a trade secret, but after careful consideration, we have decided to make this product open source. Get your very own HealthAware™ source code here: [github.com/swinzy/pz-healthaware](https://github.com/swinzy/pz-healthaware). Licence: [MIT](LICENSE). We have absolutely not been coerced by zombies.
+
 ---
 
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863184945)
