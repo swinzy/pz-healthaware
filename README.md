@@ -4,7 +4,7 @@
   <img src="preview.png" alt="HealthAware™" width="240">
 </p>
 
-Survivors, we present: **HealthAware™**
+<h3 align="center">Survivors, we present: HealthAware™</h3>
 
 Is your arm fine? Is it falling off? Until today, you had to guess. HealthAware™ adds a percentage and a trend to every status in your Health panel, so you can watch yourself fall apart with scientific accuracy.
 
