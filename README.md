@@ -1,6 +1,8 @@
 # HealthAware™
 
-![HealthAware™](preview.png)
+<p align="center">
+  <img src="preview.png" alt="HealthAware™" width="240">
+</p>
 
 Survivors, we present: **HealthAware™**
 
