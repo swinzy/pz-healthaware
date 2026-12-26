@@ -1,7 +1,8 @@
 # HealthAware™
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a>
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.uk.md">Українська</a>
 </p>
 
 <p align="center">
@@ -13,6 +14,8 @@
 </p>
 
 <h3 align="center">Survivors, we present: HealthAware™</h3>
+
+## Shows your injuries as percentages in the Health panel, and whether they are getting better or worse.
 
 Is your arm fine? Is it falling off? Until today, you had to guess. HealthAware™ adds a percentage and a trend to every status in your Health panel, so you can watch yourself fall apart with scientific accuracy.
 

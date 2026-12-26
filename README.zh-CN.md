@@ -1,7 +1,8 @@
-# HealthAware™
+# 心里有数™ | HealthAware™
 
 <p align="center">
-  <a href="README.md">English</a>
+  <a href="README.md">English</a> ·
+  <a href="README.uk.md">Українська</a>
 </p>
 
 <p align="center">
@@ -13,6 +14,8 @@
 </p>
 
 <h3 align="center">各位幸存者，隆重推出：HealthAware™</h3>
+
+## 在健康面板上用百分比显示伤势，并告诉您是在好转还是恶化。
 
 你的胳膊还好吗？是不是快掉了？以前你只能靠猜。HealthAware™ 给健康面板里的每个状态都加上百分比和趋势，让你以科学的精度，看着自己一点点散架。
 
