@@ -47,7 +47,7 @@
 活下去，注意安全。\
 *HealthAware™，让您心里有数。*
 
-虽然是商业机密，不过经过我们的慎重考虑，我们决定开源本产品，你可以在这里拿到属于你的 HealthAware™ 源码：[github.com/swinzy/pz-healthaware](https://github.com/swinzy/pz-healthaware)。许可证：[MIT](LICENSE)。我们绝对没有被僵尸胁迫。
+虽然是商业机密，不过经过我们的慎重考虑，我们决定开源本产品，你可以在这里拿到属于你的 HealthAware™ 源码：[github.com/swinzy/pz-healthaware](https://github.com/swinzy/pz-healthaware)。许可证：[MIT](LICENSE)，图片除外，见 [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md)。我们绝对没有被僵尸胁迫。
 
 ---
 

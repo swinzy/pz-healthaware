@@ -47,7 +47,7 @@
 Живіть. Бережіть себе.\
 *HealthAware™. Тепер ви знаєте.*
 
-Це комерційна таємниця, але, ретельно все зваживши, ми вирішили відкрити код цього продукту. Ваш власний вихідний код HealthAware™ чекає тут: [github.com/swinzy/pz-healthaware](https://github.com/swinzy/pz-healthaware). Ліцензія: [MIT](LICENSE). Зомбі нас до цього аж ніяк не примушували.
+Це комерційна таємниця, але, ретельно все зваживши, ми вирішили відкрити код цього продукту. Ваш власний вихідний код HealthAware™ чекає тут: [github.com/swinzy/pz-healthaware](https://github.com/swinzy/pz-healthaware). Ліцензія: [MIT](LICENSE), крім зображень: [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md). Зомбі нас до цього аж ніяк не примушували.
 
 ---
 
